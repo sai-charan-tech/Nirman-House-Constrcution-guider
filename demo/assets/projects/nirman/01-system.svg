@@ -1,0 +1,111 @@
+<svg width="433pt" height="475pt"
+ viewBox="0.00 0.00 433.22 474.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 447.36)">
+<title>NIRMAN · System architecture</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-447.36 405.86,-447.36 405.86,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="189.25" y="-403.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">System architecture</text>
+<text text-anchor="middle" x="189.25" y="-385.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M297.5,-376C297.5,-376 166.5,-376 166.5,-376 160.5,-376 154.5,-370 154.5,-364 154.5,-364 154.5,-352 154.5,-352 154.5,-346 160.5,-340 166.5,-340 166.5,-340 297.5,-340 297.5,-340 303.5,-340 309.5,-346 309.5,-352 309.5,-352 309.5,-364 309.5,-364 309.5,-370 303.5,-376 297.5,-376"/>
+<text text-anchor="middle" x="232" y="-354.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Map and plot form</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M297.5,-308C297.5,-308 166.5,-308 166.5,-308 160.5,-308 154.5,-302 154.5,-296 154.5,-296 154.5,-284 154.5,-284 154.5,-278 160.5,-272 166.5,-272 166.5,-272 297.5,-272 297.5,-272 303.5,-272 309.5,-278 309.5,-284 309.5,-284 309.5,-296 309.5,-296 309.5,-302 303.5,-308 297.5,-308"/>
+<text text-anchor="middle" x="232" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Android repository</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M232,-339.66C232,-332.29 232,-323.57 232,-315.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="234.45,-315.45 232,-308.45 229.55,-315.45 234.45,-315.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M201,-240C201,-240 119,-240 119,-240 113,-240 107,-234 107,-228 107,-228 107,-216 107,-216 107,-210 113,-204 119,-204 119,-204 201,-204 201,-204 207,-204 213,-210 213,-216 213,-216 213,-228 213,-228 213,-234 207,-240 201,-240"/>
+<text text-anchor="middle" x="160" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Retrofit API</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M213.08,-271.66C204.24,-263.55 193.6,-253.8 184.18,-245.16"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="185.61,-243.15 178.79,-240.22 182.3,-246.76 185.61,-243.15"/>
+</g>
+<!-- n8 -->
+<g id="node9" class="node">
+<title>n8</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M366.5,-240C366.5,-240 243.5,-240 243.5,-240 237.5,-240 231.5,-234 231.5,-228 231.5,-228 231.5,-216 231.5,-216 231.5,-210 237.5,-204 243.5,-204 243.5,-204 366.5,-204 366.5,-204 372.5,-204 378.5,-210 378.5,-216 378.5,-216 378.5,-228 378.5,-228 378.5,-234 372.5,-240 366.5,-240"/>
+<text text-anchor="middle" x="305" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Local Room store</text>
+</g>
+<!-- n1&#45;&gt;n8 -->
+<g id="edge8" class="edge">
+<title>n1&#45;&gt;n8</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M251.18,-271.66C260.15,-263.55 270.94,-253.8 280.49,-245.16"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="282.4,-246.74 285.95,-240.22 279.11,-243.1 282.4,-246.74"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M226,-172C226,-172 94,-172 94,-172 88,-172 82,-166 82,-160 82,-160 82,-148 82,-148 82,-142 88,-136 94,-136 94,-136 226,-136 226,-136 232,-136 238,-142 238,-148 238,-148 238,-160 238,-160 238,-166 232,-172 226,-172"/>
+<text text-anchor="middle" x="160" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">One server variant</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M160,-203.66C160,-196.29 160,-187.57 160,-179.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="162.45,-179.45 160,-172.45 157.55,-179.45 162.45,-179.45"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M138,-104C138,-104 12,-104 12,-104 6,-104 0,-98 0,-92 0,-92 0,-80 0,-80 0,-74 6,-68 12,-68 12,-68 138,-68 138,-68 144,-68 150,-74 150,-80 150,-80 150,-92 150,-92 150,-98 144,-104 138,-104"/>
+<text text-anchor="middle" x="75" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Flask MySQL path</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M137.67,-135.66C127.03,-127.4 114.19,-117.43 102.92,-108.68"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="104.22,-106.58 97.18,-104.22 101.21,-110.45 104.22,-106.58"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M311.5,-104C311.5,-104 180.5,-104 180.5,-104 174.5,-104 168.5,-98 168.5,-92 168.5,-92 168.5,-80 168.5,-80 168.5,-74 174.5,-68 180.5,-68 180.5,-68 311.5,-68 311.5,-68 317.5,-68 323.5,-74 323.5,-80 323.5,-80 323.5,-92 323.5,-92 323.5,-98 317.5,-104 311.5,-104"/>
+<text text-anchor="middle" x="246" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Flask PostGIS path</text>
+</g>
+<!-- n3&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n3&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M182.6,-135.66C193.36,-127.4 206.34,-117.43 217.75,-108.68"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="219.49,-110.43 223.56,-104.22 216.51,-106.54 219.49,-110.43"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M126,-36C126,-36 24,-36 24,-36 18,-36 12,-30 12,-24 12,-24 12,-12 12,-12 12,-6 18,0 24,0 24,0 126,0 126,0 132,0 138,-6 138,-12 138,-12 138,-24 138,-24 138,-30 132,-36 126,-36"/>
+<text text-anchor="middle" x="75" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">MySQL spatial</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M75,-67.66C75,-60.29 75,-51.57 75,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="77.45,-43.45 75,-36.45 72.55,-43.45 77.45,-43.45"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M288,-36C288,-36 204,-36 204,-36 198,-36 192,-30 192,-24 192,-24 192,-12 192,-12 192,-6 198,0 204,0 204,0 288,0 288,0 294,0 300,-6 300,-12 300,-12 300,-24 300,-24 300,-30 294,-36 288,-36"/>
+<text text-anchor="middle" x="246" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">PostgreSQL</text>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M246,-67.66C246,-60.29 246,-51.57 246,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="248.45,-43.45 246,-36.45 243.55,-43.45 248.45,-43.45"/>
+</g>
+</g>
+</svg>

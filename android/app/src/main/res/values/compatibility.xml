@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources><string name="splash_card_1">Check Risks</string>
+    <string name="splash_card_2">Know Restrictions</string>
+    <string name="splash_card_3">Build with Confidence</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="select_on_map">Select on Map</string>
+    <string name="enter_plot_details">Enter Plot Details</string>
+    <string name="view_saved_locations">View Saved Locations</string>
+    <string name="promo_title">Plan Today\nBuild a Safer Tomorrow</string>
+    <string name="recent_searches">Recent Searches</string>
+
+    <string name="enter_plot_details_title">Enter Plot Details</string>
+    <string name="enter_plot_details_subtitle">Provide construction details to get accurate analysis.</string>
+    <string name="analyze_location">Analyze Location</string>
+
+    <string name="analyzing_title">Analyzing Locationâ€¦</string>
+    <string name="analyzing_subtitle">Checking multiple data sources to assess risks and building rules.</string>
+    <string name="detail_what_checked">What we checked</string>
+    <string name="detail_distance">Distance</string>
+    <string name="detail_source">Source</string>
+    <string name="detail_why_flagged">Why this was flagged</string>
+    <string name="detail_verify">How to verify</string>
+    <string name="close">Close</string>
+
+    <string name="analysis_result">Analysis Result</string>
+    <string name="check_another_location">Check Another Location</string>
+
+    <string name="regulatory_information">Regulatory Information</string>
+    <string name="building_rules_limits">Building Rules &amp; Limits</string>
+    <string name="saved_locations">Saved Locations</string>
+    <string name="profile_guest">Guest User</string>
+    <string name="profile_app_info">App Information</string>
+    <string name="profile_about">About NIRMAN</string>
+    <string name="profile_about_body">NIRMAN helps you assess land safety and building regulations before you build, using publicly available government and geospatial data for Hyderabad and Telangana.</string>
+    <string name="profile_data_sources">Data Sources</string>
+    <string name="profile_data_sources_body">Groundwater levels, soil and terrain data, flood and hazard zones, and land use records sourced from public government datasets.</string>
+    <string name="disclaimer_title">Disclaimer</string>
+    <string name="profile_disclaimer_body">NIRMAN is a decision-support tool only and does not replace official approval from local municipal or regulatory authorities.</string>
+    <string name="title_reports">Reports</string>
+    <string name="empty_reports">No reports yet. Analyze a location to generate your first report.</string>
+
+    <string name="build_responsibly">Build responsibly.\nFor a safer and stronger Hyderabad.</string>
+
+    <string name="app_version_format">Version %1$s</string>
+    <string name="no_internet">No internet connection. Please check your network and try again.</string>
+    <string name="backend_unavailable">Server is currently unavailable. Please try again later.</string>
+<color name="teal">#00A9A5</color>
+    <color name="status_safe">#16A56B</color>
+    <color name="status_caution">#F5A623</color>
+    <color name="status_high_risk">#EF4444</color>
+    <color name="status_verification">#64748B</color>
+
+    <color name="overlay_green">#4016A56B</color>
+    <color name="map_water">#66B7E4E8</color>
+    <color name="map_land">#66D9EAD3</color>
+    <color name="map_road">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,87 @@
+<svg width="354pt" height="475pt"
+ viewBox="0.00 0.00 353.72 474.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 447.36)">
+<title>NIRMAN · UI prototype</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-447.36 326.36,-447.36 326.36,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="149.5" y="-403.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">UI prototype</text>
+<text text-anchor="middle" x="149.5" y="-385.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M131,-376C131,-376 12,-376 12,-376 6,-376 0,-370 0,-364 0,-364 0,-352 0,-352 0,-346 6,-340 12,-340 12,-340 131,-340 131,-340 137,-340 143,-346 143,-352 143,-352 143,-364 143,-364 143,-370 137,-376 131,-376"/>
+<text text-anchor="middle" x="71.5" y="-354.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Prototype splash</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M95.5,-308C95.5,-308 47.5,-308 47.5,-308 41.5,-308 35.5,-302 35.5,-296 35.5,-296 35.5,-284 35.5,-284 35.5,-278 41.5,-272 47.5,-272 47.5,-272 95.5,-272 95.5,-272 101.5,-272 107.5,-278 107.5,-284 107.5,-284 107.5,-296 107.5,-296 107.5,-302 101.5,-308 95.5,-308"/>
+<text text-anchor="middle" x="71.5" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Home</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M71.5,-339.66C71.5,-332.29 71.5,-323.57 71.5,-315.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="73.95,-315.45 71.5,-308.45 69.05,-315.45 73.95,-315.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M124,-240C124,-240 19,-240 19,-240 13,-240 7,-234 7,-228 7,-228 7,-216 7,-216 7,-210 13,-204 19,-204 19,-204 124,-204 124,-204 130,-204 136,-210 136,-216 136,-216 136,-228 136,-228 136,-234 130,-240 124,-240"/>
+<text text-anchor="middle" x="71.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Land selection</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M71.5,-271.66C71.5,-264.29 71.5,-255.57 71.5,-247.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="73.95,-247.45 71.5,-240.45 69.05,-247.45 73.95,-247.45"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M112.5,-172C112.5,-172 30.5,-172 30.5,-172 24.5,-172 18.5,-166 18.5,-160 18.5,-160 18.5,-148 18.5,-148 18.5,-142 24.5,-136 30.5,-136 30.5,-136 112.5,-136 112.5,-136 118.5,-136 124.5,-142 124.5,-148 124.5,-148 124.5,-160 124.5,-160 124.5,-166 118.5,-172 112.5,-172"/>
+<text text-anchor="middle" x="71.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Plot details</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M71.5,-203.66C71.5,-196.29 71.5,-187.57 71.5,-179.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="73.95,-179.45 71.5,-172.45 69.05,-179.45 73.95,-179.45"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M116,-104C116,-104 27,-104 27,-104 21,-104 15,-98 15,-92 15,-92 15,-80 15,-80 15,-74 21,-68 27,-68 27,-68 116,-68 116,-68 122,-68 128,-74 128,-80 128,-80 128,-92 128,-92 128,-98 122,-104 116,-104"/>
+<text text-anchor="middle" x="71.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Timed steps</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M71.5,-135.66C71.5,-128.29 71.5,-119.57 71.5,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="73.95,-111.45 71.5,-104.45 69.05,-111.45 73.95,-111.45"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M191.5,-36C191.5,-36 101.5,-36 101.5,-36 95.5,-36 89.5,-30 89.5,-24 89.5,-24 89.5,-12 89.5,-12 89.5,-6 95.5,0 101.5,0 101.5,0 191.5,0 191.5,0 197.5,0 203.5,-6 203.5,-12 203.5,-12 203.5,-24 203.5,-24 203.5,-30 197.5,-36 191.5,-36"/>
+<text text-anchor="middle" x="146.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Demo result</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M91.21,-67.66C100.51,-59.47 111.71,-49.62 121.59,-40.92"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="123.29,-42.69 126.93,-36.22 120.05,-39.01 123.29,-42.69"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M287,-104C287,-104 158,-104 158,-104 152,-104 146,-98 146,-92 146,-92 146,-80 146,-80 146,-74 152,-68 158,-68 158,-68 287,-68 287,-68 293,-68 299,-74 299,-80 299,-80 299,-92 299,-92 299,-98 293,-104 287,-104"/>
+<text text-anchor="middle" x="222.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="white">MockDataProvider</text>
+</g>
+<!-- n6&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n6&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M202.53,-67.66C193.11,-59.47 181.75,-49.62 171.74,-40.92"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="173.23,-38.96 166.33,-36.22 170.01,-42.66 173.23,-38.96"/>
+</g>
+</g>
+</svg>

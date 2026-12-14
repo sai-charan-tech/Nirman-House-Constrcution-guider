@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="plot_area_units">
+        <item>Sq.ft</item>
+        <item>Sq.yd</item>
+        <item>Guntas</item>
+        <item>Acres</item>
+    </string-array>
+
+    <string-array name="road_width_units">
+        <item>Feet</item>
+        <item>Meters</item>
+    </string-array>
+
+    <string-array name="building_types">
+        <item>Residential</item>
+        <item>Commercial</item>
+        <item>Industrial</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="construction_types">
+        <item>Independent House</item>
+        <item>Apartment</item>
+        <item>Commercial Building</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="purposes">
+        <item>Self Use</item>
+        <item>Rental</item>
+        <item>Commercial</item>
+        <item>Other</item>
+    </string-array>
+</resources>

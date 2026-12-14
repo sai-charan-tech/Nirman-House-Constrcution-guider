@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEBUG BUILDS ONLY (app/src/debug/... is only merged into debug builds - this file
+  is never included in a release APK). It overrides the strict
+  app/src/main/res/xml/network_security_config.xml, which only allows cleartext HTTP
+  to 10.0.2.2/localhost/127.0.0.1 (the emulator).
+
+  This one allows cleartext HTTP to ANY host, so that running the backend with
+  `python app.py serve` and pointing BuildConfig.BASE_URL at your PC's printed LAN IP
+  (e.g. http://10.0.2.2:8080/) also works when testing on a real phone on the
+  same Wi-Fi network - not just the Android Studio emulator.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

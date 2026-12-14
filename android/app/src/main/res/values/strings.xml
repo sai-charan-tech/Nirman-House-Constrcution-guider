@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NIRMAN</string>
+
+    <!-- Titles -->
+    <string name="title_plot_details">Plot Details</string>
+    <string name="title_analyzing">Analyzing</string>
+    <string name="title_result">Analysis Result</string>
+    <string name="title_map_layers">Map Layers</string>
+
+    <!-- Subtitles / messages -->
+    <string name="subtitle_analyzing">Checking multiple data sources to assess risks and building rules</string>
+    <string name="subtitle_plot_details">Provide construction details to get accurate analysis</string>
+    <string name="analysis_failed_title">Analysis Failed</string>
+    <string name="analysis_failed_body">Something went wrong while analyzing this location. Please try again.</string>
+    <string name="analyzing_footer">This may take a few moments…</string>
+    <string name="retry">Retry</string>
+
+    <!-- Plot details -->
+    <string name="selected_location">Selected Location</string>
+    <string name="edit_location">Edit Location</string>
+    <string name="plot_and_building_details">Plot &amp; Building Details</string>
+    <string name="label_total_plot_area">Plot Area</string>
+    <string name="label_road_width">Road Width</string>
+
+    <!-- Common -->
+    <string name="three_d_simulation">3D Simulation</string>
+    <string name="datasets">Datasets</string>
+    <string name="detailed_analysis">Detailed Analysis</string>
+    <string name="draw_plot">Draw Plot</string>
+    <string name="draw_plot_instruction">Tap on the map to mark the corners of your plot</string>
+    <string name="approx_area">Approx. Area</string>
+    <string name="confirm_plot">Confirm Plot</string>
+    <string name="search_hint">Search location…</string>
+    <string name="home">Home</string>
+    <string name="map">Map</string>
+    <string name="analyze">Analyze</string>
+    <string name="reports">Reports</string>
+    <string name="saved">Saved</string>
+    <string name="more">More</string>
+    <string name="label_floors">Number of Floors</string>
+    <string name="label_building_type">Building Type</string>
+    <string name="label_construction_type">Construction Type</string>
+    <string name="label_purpose">Purpose</string>
+    <string name="label_basement">Basement</string>
+    <string name="label_existing_structure">Existing Structure</string>
+    <string name="submit_for_analysis">Analyze Location</string>
+
+    <string name="overall_site_status">Overall Site Status</string>
+    <string name="building_feasibility">Building Feasibility</string>
+    <string name="why_this_result">Why this result?</string>
+    <string name="view_on_map">View on Map</string>
+    <string name="save_report">Save Report</string>
+    <string name="view_full_report">View Full Report</string>
+
+    <string name="safety_report_title">Safety Report</string>
+    <string name="download_pdf">Download PDF</string>
+    <string name="share">Share</string>
+    <string name="report_disclaimer">This report is for informational purposes only. Actual compliance depends on local municipal norms.</string>
+
+    <string name="edit_area">Edit Area</string>
+    <string name="proceed">Proceed</string>
+
+    <string name="tagline">Smart Land &amp; Building Compliance</string>
+    <string name="splash_headline">Verify land safety and building rules in seconds</string>
+    <string name="get_started">Get Started</string>
+    <string name="splash_disclaimer">By continuing, you agree to our Terms of Service</string>
+</resources>

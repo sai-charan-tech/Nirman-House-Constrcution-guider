@@ -1,0 +1,9 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+//
+// NOTE (see MAPS_FIX_REPORT.md section 2): this project previously had a SECOND, conflicting
+// root build.gradle.kts that pulled in the Kotlin/Compose plugin for an unrelated
+// "com.example.nirman" template module. That file has been removed. This is now the single
+// authoritative root build script, matching the real Java/Retrofit/Room/Maps NIRMAN app.
+plugins {
+    id 'com.android.application' version '8.3.2' apply false
+}

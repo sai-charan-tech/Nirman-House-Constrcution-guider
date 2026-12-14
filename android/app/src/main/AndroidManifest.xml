@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:name=".NirmanApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:theme="@style/Theme.Nirman"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Nirman.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          Minimal, isolated osmdroid (OpenStreetMap) smoke test. No NIRMAN GIS overlays,
+          Retrofit, or Room are involved here - this activity's only job is to prove real map
+          tiles render, before NIRMAN's real MapFragment is trusted. See OSMDROID_MIGRATION.md.
+        -->
+        <activity
+            android:name=".diagnostics.MapDiagnosticActivity"
+            android:exported="true"
+            android:label="Maps Diagnostic" />
+
+        <activity
+            android:name=".activities.PlotDetailsActivity"
+            android:exported="false"
+            android:label="@string/title_plot_details"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".activities.AnalyzingActivity"
+            android:exported="false"
+            android:label="@string/title_analyzing"
+            android:parentActivityName=".activities.PlotDetailsActivity" />
+
+        <activity
+            android:name=".activities.ResultActivity"
+            android:exported="false"
+            android:label="@string/title_result"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".activities.MapLayersActivity"
+            android:exported="false"
+            android:label="@string/title_map_layers"
+            android:parentActivityName=".activities.ResultActivity" />
+
+        <activity android:name=".activities.BuildingRulesActivity" android:exported="false" />
+        <activity android:name=".activities.DatasetsActivity" android:exported="false" />
+        <activity android:name=".activities.DetailedAnalysisActivity" android:exported="false" />
+        <activity android:name=".activities.DrawAreaActivity" android:exported="false" />
+        <activity android:name=".activities.MapActiveLayersActivity" android:exported="false" />
+        <activity android:name=".activities.RegulatoryInfoActivity" android:exported="false" />
+        <activity android:name=".activities.SafetyReportActivity" android:exported="false" />
+        <activity android:name=".activities.SelectLandActivity" android:exported="false" />
+        <activity android:name=".activities.SplashActivity" android:exported="false" />
+        <activity android:name=".activities.ThreeDSimulationActivity" android:exported="false" />
+        <activity android:name=".activities.ThreeDViewActivity" android:exported="false" />
+    </application>
+
+</manifest>

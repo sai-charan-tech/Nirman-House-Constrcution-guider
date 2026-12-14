@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Arial,sans-serif"><title>Site report · illustrative interface</title>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#09182a" opacity="1"/>
+<text x="25" y="40" fill="#f2f7ff" font-size="14" font-weight="500" text-anchor="start">09:41</text>
+<text x="365" y="40" fill="#60e4b3" font-size="13" font-weight="700" text-anchor="end">DEMO</text>
+<rect x="24" y="75" width="30" height="30" rx="8" fill="#60e4b3" opacity="1"/>
+<text x="39" y="97" fill="#09182a" font-size="18" font-weight="800" text-anchor="middle">N</text>
+<text x="67" y="97" fill="#60e4b3" font-size="15" font-weight="800" text-anchor="start">NIRMAN</text>
+<text x="23" y="163" fill="#f5f9ff" font-size="31" font-weight="750" text-anchor="start">Site report</text>
+<rect x="24" y="195" width="342" height="214" rx="20" fill="#122946" opacity="1"/>
+<clipPath id="map"><rect x="24" y="195" width="342" height="214" rx="20"/></clipPath><g clip-path="url(#map)">
+<rect x="24" y="195" width="342" height="214" rx="0" fill="#e4e9d9" opacity="1"/>
+<path d="M30 405Q165 321 112 185L11 161V455Z" fill="#86c5ec"/><path d="M120 233L348 281M110 334L365 390M150 408L239 198M264 420L359 195M83 310L130 307L315 211M167 216L160 404" stroke="#fff" stroke-width="12" fill="none"/><path d="M87 309L365 353M174 396L255 165" stroke="#eeb974" stroke-width="6" fill="none"/><path d="M227 265L290 281L268 331L208 318Z" fill="#30ab9877" stroke="#168276" stroke-width="3"/>
+</g>
+<circle cx="246" cy="291" r="16" fill="#103772"/>
+<circle cx="246" cy="291" r="6" fill="#fff"/>
+<text x="25" y="445" fill="#60e4b3" font-size="13" font-weight="700" text-anchor="start">SAMPLE GEOGRAPHY</text>
+<rect x="24" y="462" width="342" height="57" rx="12" fill="#122946" opacity="1"/>
+<text x="40" y="497" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Water distance</text>
+<text x="347" y="497" fill="#60e4b3" font-size="16" font-weight="700" text-anchor="end">45 m</text>
+<rect x="24" y="533" width="342" height="57" rx="12" fill="#122946" opacity="1"/>
+<text x="40" y="568" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Drainage</text>
+<text x="347" y="568" fill="#60e4b3" font-size="16" font-weight="700" text-anchor="end">30 m</text>
+<rect x="24" y="604" width="342" height="57" rx="12" fill="#122946" opacity="1"/>
+<text x="40" y="639" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Boundary</text>
+<text x="347" y="639" fill="#60e4b3" font-size="16" font-weight="700" text-anchor="end">Outside</text>
+<rect x="24" y="738" width="342" height="56" rx="14" fill="#60e4b3" opacity="1"/>
+<text x="195" y="773" fill="#09182a" font-size="19" font-weight="750" text-anchor="middle">Score    88 / 100</text>
+<rect x="136" y="824" width="118" height="5" rx="3" fill="#91a1b7" opacity="1"/>
+</svg>

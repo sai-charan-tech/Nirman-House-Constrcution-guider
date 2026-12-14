@@ -1,0 +1,83 @@
+plugins {
+    id 'com.android.application'
+}
+
+// --- Maps: OpenStreetMap via osmdroid --------------------------------------------------------
+// This project used to require a Google Maps API key (com.google.android.geo.API_KEY), which
+// needs Cloud billing + SHA-1 registration before any tile will render (see the old
+// MAPS_FIX_REPORT.md). The Flutter sibling app never had that problem because it uses
+// flutter_map + OpenStreetMap tiles, which need ZERO API key. This module now uses osmdroid,
+// the native-Android equivalent of flutter_map, for the exact same reason: it just works,
+// with no Google Cloud Console setup required. See OSMDROID_MIGRATION.md for the full story.
+
+android {
+    namespace 'com.nirman.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.nirman.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        buildConfigField "String", "BASE_URL", "\"http://10.0.2.2:8080/\""
+    }
+
+    buildTypes {
+        debug {
+            buildConfigField "String", "BASE_URL", "\"http://10.0.2.2:8080/\""
+        }
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            buildConfigField "String", "BASE_URL", "\"https://your-production-host.example.com/\""
+        }
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.core:core:1.12.0'
+    implementation 'androidx.fragment:fragment:1.6.2'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.7.0'
+
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.12.0'
+
+    // Current-location fetch only (FusedLocationProviderClient) - no API key/billing needed,
+    // this is just Google Play services, not the Maps SDK.
+    implementation 'com.google.android.gms:play-services-location:21.1.0'
+
+    // OpenStreetMap tiles - the native-Android equivalent of the Flutter app's flutter_map +
+    // OpenStreetMap setup. No API key, no billing, no SHA-1 registration required.
+    implementation 'org.osmdroid:osmdroid-android:6.1.20'
+
+    implementation 'androidx.room:room-runtime:2.6.1'
+    annotationProcessor 'androidx.room:room-compiler:2.6.1'
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

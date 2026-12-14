@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <string name="analyzing_progress_format">Check %1$d of %2$d</string>
+  <string name="app_tagline">Explore a plot and understand the checks behind its score</string>
+  <string name="card_building_rules">Building rules</string>
+  <string name="card_drainage">Drainage</string>
+  <string name="card_elevation">Elevation</string>
+  <string name="card_flood">Flood exposure</string>
+  <string name="card_ftl">Full tank level</string>
+  <string name="card_hazards">Natural hazards</string>
+  <string name="card_hydra">HYDRA</string>
+  <string name="card_landuse">Land use</string>
+  <string name="card_setbacks">Setbacks</string>
+  <string name="card_water">Water bodies</string>
+  <string name="continue_button">Continue</string>
+  <string name="empty_saved">No plots saved yet</string>
+  <string name="error_floors_required">Enter the number of floors</string>
+  <string name="error_plot_area_required">Enter the plot area</string>
+  <string name="error_road_width_required">Enter the road width</string>
+  <string name="label_far_fsi">FAR / FSI</string>
+  <string name="label_floor_limit">Floor limit</string>
+  <string name="label_plot_area">Plot area</string>
+  <string name="label_proposed_floors">Proposed floors</string>
+  <string name="label_road_width_result">Road width</string>
+  <string name="label_setback">Setback</string>
+  <string name="location_permission_denied">Location unavailable. Select a point manually.</string>
+  <string name="nav_map">Map</string>
+  <string name="nav_profile">Profile</string>
+  <string name="nav_reports">Reports</string>
+  <string name="nav_saved">Saved</string>
+  <string name="no_gis_result">No spatial data is available for this point.</string>
+  <string name="not_available">Not available</string>
+  <string name="remove">Remove</string>
+  <string name="score_format">%1$d / 100</string>
+  <string name="step_building_rules">Building rules</string>
+  <string name="step_drainage">Drainage</string>
+  <string name="step_elevation">Elevation</string>
+  <string name="step_final">Prepare report</string>
+  <string name="step_flood">Flood exposure</string>
+  <string name="step_ftl">Full tank level</string>
+  <string name="step_groundwater">Groundwater</string>
+  <string name="step_hazards">Natural hazards</string>
+  <string name="step_hydra">HYDRA</string>
+  <string name="step_landuse">Land use</string>
+  <string name="step_setbacks">Setbacks</string>
+  <string name="step_water">Water bodies</string>
+  <string name="tap_to_select">Tap the map to select a point</string>
+  <string name="title_saved">Saved</string>
+  <string name="use_current_location">Use current location</string>
+  <style name="TextAppearance.Nirman.SectionTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+    <item name="android:textStyle">bold</item>
+  </style>
+</resources>

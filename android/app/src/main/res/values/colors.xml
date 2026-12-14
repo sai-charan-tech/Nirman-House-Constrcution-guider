@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="off_white">#F4F6FA</color>
+    <color name="background">#F5F7FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+
+    <!-- Brand / Navy -->
+    <color name="navy">#0D1B33</color>
+    <color name="navy_dark">#0D1B33</color>
+    <color name="navy_darker">#091326</color>
+    <color name="primary">#0D1B33</color>
+    <color name="primary_variant">#091326</color>
+
+    <!-- Blues -->
+    <color name="blue">#1B6CA8</color>
+    <color name="light_blue">#E3F2FD</color>
+    <color name="accent">#1E8E3E</color>
+
+    <!-- Status colors -->
+    <color name="green">#2E7D32</color>
+    <color name="status_green">#1E8E3E</color>
+    <color name="status_green_bg">#E5F5EA</color>
+
+    <color name="yellow">#F9A825</color>
+    <color name="status_yellow">#B26A00</color>
+    <color name="status_yellow_bg">#FFF3D6</color>
+
+    <color name="red">#C62828</color>
+    <color name="status_red">#C62828</color>
+    <color name="status_red_bg">#FDE7E7</color>
+
+    <color name="grey">#757575</color>
+    <color name="light_grey">#EEEEEE</color>
+    <color name="status_grey">#6B7280</color>
+    <color name="status_grey_bg">#EDEEF1</color>
+
+    <!-- Text -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="amber">#FFC107</color>
+</resources>
